@@ -23,6 +23,7 @@ Sistema de Información Pecuaria
 - TabOut `alduncanson.react-hooks-snippets`
 - Bracket Pair Colorizer 2 `alduncanson.react-hooks-snippets`
 #### VS Code config
+> `ctrl + shift + p` > `json settings`
 ```json
     "editor.formatOnSave": true,
     "prettier.requireConfig": true,
