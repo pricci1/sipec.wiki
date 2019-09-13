@@ -16,7 +16,7 @@ para que se vea bien en Github
 Footer: explicado más abajo
 ```
 
-### Algunos estándares y buenas prácticas:
+### Algunos estándares y buenas prácticas generales:
 #### Escribir el *subject* en imperativo
 El mensaje del commit describe lo que el cambio *hace* y no lo que se *hizo*. Por lo tanto hay que usar imperativo, no pasado.
 ``` 
@@ -36,4 +36,18 @@ Using a validator that is run after the user gets out of the input or clicks the
 - You can use a list too
 - Like this
 ```
+#### En el *footer* se menciona si el commit arregla algún issue (abrieta en GitHub)
+``` 
+# Ejemplo:
+Add form validation
+
+Using a validator that is run after the user gets out of the input or clicks the "Send" button
+
+Closes #22
+```
+GitHub automáticamente cierra el issue al detectar esa linea.
+### Estándar para nuestro proyecto
+El *subject* del mensajes los vamos a escribir con la siguiente estructura:
+`tag(contexto): resto del subject`
+
 ### Commitizen
