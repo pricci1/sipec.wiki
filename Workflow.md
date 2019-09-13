@@ -47,7 +47,20 @@ Closes #22
 ```
 GitHub automáticamente cierra el issue al detectar esa linea.
 ### Estándar para nuestro proyecto
+> Más o menos el [Git Commit Message Conventions de Angular](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)
+
 El *subject* del mensajes los vamos a escribir con la siguiente estructura:
 `tag(contexto): resto del subject`
+
+Tags, según lo que hace el commit
+- feat: cuando se está trabajando en un feature
+- fix: arregla algún error
+- docs: modifica documentación (e.g. el README)
+- style: arregla el formating del código, pero no se cambia su funcionalidad 
+- refractor: se refracta el código pero no cambia funcionalidad (e.g se convierte un componente de clase a función / se extrae un pedazo de código y se hace una función) 
+- chore: otras cosas cómo añadir dependencias
+
+Contexto: generalmente el nombre del branch en que se está trabajando, que es el feature
+> chore(deps): update react to version 16.9
 
 ### Commitizen
