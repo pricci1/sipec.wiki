@@ -1,3 +1,5 @@
+Ver menú lateral ------------------------------->
+
 Sistema de Información Pecuaria
 ===============================
 [CodeSandbox](https://codesandbox.io/s/github/pricci1/sipec)
