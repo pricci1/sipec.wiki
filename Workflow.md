@@ -3,27 +3,6 @@
 Básicamente, cada *feature* se trabaja en su propio *branch* y cuando se quiere hacer *merge* con master se abre un "Pull Request" que va a ser aceptado/rechazado sugiriendo algún tipo de cambio.
 
 Cada vez que se pushea a master, automáticamente se va deployear usando [TravisCI](https://travis-ci.com/pricci1/sipec). 
-### Ejemplo Workflow
-1. Se crea un branch para trabajar en la pagina principal, llamado `landing-page`
-2. Se hacen modificaciones y se crea el commit: `feat(landing-page): add a meaningful title`
-3. Como ya está todo listo. se crea un Pull Request a master
-![PR a master](https://i.snipboard.io/PQ9xuN.jpg)
-3. Se discute el PR y se sugieren cambios si es necesario. También creé un Issue como ejemplo
-![](https://i.snipboard.io/vIJf8A.jpg)
-4. Se arregla el problema y se pushea el cambio al mismo branch
-```
-fix(landing-page): typo in title
-
-Something in the body just as example
-
-Closes #2
-```
-5. Como ahora está todo bien se acepta el PR
-![](https://i.snipboard.io/17cu0S.jpg)
-![](https://i.snipboard.io/xXOMa8.jpg)
-GitHub se da cuenta de que el último commit arreglaba el issue #2 así que lo cierra
-![](https://i.snipboard.io/QewFEW.jpg)
-6. Listo!
 
 ## Mensajes commit
 Es importante que los mensajes de los commits sean significativos para que uno mismo y otros entiendan que es lo que hace dicho código.
@@ -86,3 +65,25 @@ Contexto: generalmente el nombre del branch en que se está trabajando, que es e
 > chore(deps): update react to version 16.9
 
 ### Commitizen
+
+## Ejemplo Workflow
+1. Se crea un branch para trabajar en la pagina principal, llamado `landing-page`
+2. Se hacen modificaciones y se crea el commit: `feat(landing-page): add a meaningful title`
+3. Como ya está todo listo. se crea un Pull Request a master
+![PR a master](https://i.snipboard.io/PQ9xuN.jpg)
+3. Se discute el PR y se sugieren cambios si es necesario. También creé un Issue como ejemplo
+![](https://i.snipboard.io/vIJf8A.jpg)
+4. Se arregla el problema y se pushea el cambio al mismo branch
+```
+fix(landing-page): typo in title
+
+Something in the body just as example
+
+Closes #2
+```
+5. Como ahora está todo bien se acepta el PR
+![](https://i.snipboard.io/17cu0S.jpg)
+![](https://i.snipboard.io/xXOMa8.jpg)
+GitHub se da cuenta de que el último commit arreglaba el issue #2 así que lo cierra
+![](https://i.snipboard.io/QewFEW.jpg)
+6. Listo!
