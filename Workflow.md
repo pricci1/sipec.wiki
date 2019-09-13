@@ -1,4 +1,3 @@
-# Workflow
 ## [GitHub flow](https://guides.github.com/introduction/flow/)
 Básicamente, cada *feature* se trabaja en su propio *branch* y cuando se quiere hacer *merge* con master se abre un "Pull Request" que va a ser aceptado/rechazado sugiriendo algún tipo de cambio.
 
