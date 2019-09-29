@@ -49,5 +49,21 @@ export const anotherThingYouCanDoWithDiios = async (apiInstance, stuff, andMore)
   await apiInstance.post(...);
   ...
 };
+```
+Como `DiioAPI.js` no es un componente, no puede consumir del proveedor de un contexto, por ende no puede recibir una instancia de la API por si solo. Por esto es necesario que uno le pase la instancia de la API al utilizar alguno de las funciones en un componente:
+
+```js
+import React, { useContext, useState } from "react";
+import APIContext from "../APIProvider";
+import "./DiioAPI";
+
+const Diio = () => {
+  const api = useContext(APIContext);
+  const [diios, setDiios] = useState([]);
+
+  ....
+  getDiiosRange(api, 1000, 1123).then(setDiios);
+  ....
+}
 
 ```
