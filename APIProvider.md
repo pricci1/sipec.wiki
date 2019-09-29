@@ -55,7 +55,7 @@ Como `DiioAPI.js` no es un componente, no puede consumir del proveedor de un con
 ```js
 import React, { useContext, useState } from "react";
 import APIContext from "../APIProvider";
-import "./DiioAPI";                       // <--- IMPORTO TODAS LAS UTILIDADES
+import { getDiiosRange } "./DiioAPI";                       // <--- IMPORTO UTILIDADES
 
 const Diio = () => {
   const api = useContext(APIContext);
