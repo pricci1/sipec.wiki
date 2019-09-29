@@ -8,14 +8,14 @@ El componente que quiera hacer request debe consumir del APIProvider usando el c
 
 ```js
 import React, { useContext } from "react";
-import APIContext from "../APIProvider";
+import APIContext from "../../APIProvider"; // <--- IMPORTO EL CONTEXTO
 
 const myComponent = () => {
-  const api = useContext(APIContext);
+  const api = useContext(APIContext);  // <--- OBTENGO LA INSTANCIA DE LA API
 
   ....
   const sendStuffToBackend = (payload) => {
-    api.post(ruta_backend, payload);
+    api.post(ruta_backend, payload);  // <--- USO
   }
   ....
 }
@@ -55,14 +55,14 @@ Como `DiioAPI.js` no es un componente, no puede consumir del proveedor de un con
 ```js
 import React, { useContext, useState } from "react";
 import APIContext from "../APIProvider";
-import "./DiioAPI";
+import "./DiioAPI";                       // <--- IMPORTO TODAS LAS UTILIDADES
 
 const Diio = () => {
   const api = useContext(APIContext);
   const [diios, setDiios] = useState([]);
 
   ....
-  getDiiosRange(api, 1000, 1123).then(setDiios);
+  getDiiosRange(api, 1000, 1123).then(setDiios); // <--- LE PASO api
   ....
 }
 
