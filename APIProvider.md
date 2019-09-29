@@ -21,3 +21,33 @@ const myComponent = () => {
 }
 
 ```
+
+Probablemente las operaciones que deben realizar al enviar u obtener cosas del backend se empiecen a complejizar o deben ser reutilizadas, por lo que convenga agrupar todas en una archivo aparte (que no es un componente de React):
+
+```js
+// en ./components/Diio/DiioAPI.js
+
+export const getAllDiios = async apiInstance => {
+  await apiInstance.get(...);
+  ...
+};
+
+export const getDiiosRange = (apiInstance, from, to) => {
+  apiInstance
+    .get(...)
+    .then(...);
+  ...
+};
+
+export const postDiio = async (apiInstance, diio) => {
+  await apiInstance.post(...);
+  ...
+};
+
+export const anotherThingYouCanDoWithDiios = async (apiInstance, stuff, andMore) => {
+  await apiInstance.get(...);
+  await apiInstance.post(...);
+  ...
+};
+
+```
