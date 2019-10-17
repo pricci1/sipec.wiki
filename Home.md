@@ -14,6 +14,11 @@ Sistema de Información Pecuaria
 
 ### Iniciar dev server
 `npm run dev`
+#### Iniciar dev server con login desactivado
+`npm run dev-nl`
+> Si están trabajando en un branch no actualizado con master desde que se introdujo esta feature:
+>
+> `git cherry-pick e92cde03ed01f220fd0e6f122a210cb1645471b4` 
 
 ## Setup recomendado
 ### [VS Code](https://code.visualstudio.com/)
