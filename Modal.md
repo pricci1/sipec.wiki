@@ -1,5 +1,8 @@
 El modal está implementado como un custom hook `useModal`.
 
+> Si no está actualizados con master, agregarlo en otra branch: 
+> `git cherry-pick a6b169ea90c57a151e1f98abd83d33ddf1cc7c41`
+
 ## Uso modal
 ```js
 ...
